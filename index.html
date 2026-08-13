@@ -1,41 +1,307 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Language Alarm Privacy Policy</title>
-    <style>
-        body { font-family: -apple-system, sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-        h1 { color: #007AFF; }
-        h2 { color: #333; margin-top: 30px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Privacy Policy for the Language Alarm Android app.">
+
+  <title>Language Alarm Privacy Policy</title>
+
+  <style>
+    :root {
+      color-scheme: light dark;
+      --background: #f4f7fb;
+      --surface: #ffffff;
+      --text: #1f2937;
+      --muted: #64748b;
+      --accent: #2563eb;
+      --border: #dbe3ee;
+      --shadow: 0 12px 32px rgba(15, 23, 42, 0.08);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      background: var(--background);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        Helvetica, Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+    }
+
+    main {
+      width: min(860px, calc(100% - 32px));
+      margin: 48px auto;
+      padding: clamp(28px, 5vw, 56px);
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      box-shadow: var(--shadow);
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+    }
+
+    h1,
+    h2 {
+      line-height: 1.25;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2rem, 5vw, 3rem);
+      letter-spacing: -0.03em;
+    }
+
+    h2 {
+      margin: 36px 0 12px;
+      font-size: 1.35rem;
+    }
+
+    p {
+      margin: 0 0 16px;
+    }
+
+    .updated {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    ul {
+      margin: 10px 0 0;
+      padding-left: 1.4rem;
+    }
+
+    li {
+      margin-bottom: 12px;
+    }
+
+    strong {
+      color: var(--text);
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    a:hover {
+      text-decoration-thickness: 2px;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --background: #0f172a;
+        --surface: #172033;
+        --text: #e5e7eb;
+        --muted: #aab6c8;
+        --accent: #7db1ff;
+        --border: #334155;
+        --shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+      }
+    }
+
+    @media (max-width: 600px) {
+      main {
+        width: 100%;
+        margin: 0;
+        border: 0;
+        border-radius: 0;
+        box-shadow: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
-    <h1>Language Alarm Privacy Policy</h1>
-    <p><strong>Last Updated:</strong> January 1, 2026</p>
-    
-    <h2>Information We Collect</h2>
-    <p>Language Alarm collects minimal data:</p>
-    <ul>
-        <li><strong>Device Identifier:</strong> Used for Google TTS API rate limiting</li>
-        <li><strong>User Preferences:</strong> Language, difficulty, alarm times (stored locally on device)</li>
-        <li><strong>TTS Usage:</strong> Character counts for Google Cloud TTS tracking</li>
-    </ul>
-    
-    <h2>Information We DO NOT Collect</h2>
-    <ul>
-        <li>Personal information (name, email, phone)</li>
+  <main>
+    <header>
+      <h1>Language Alarm Privacy Policy</h1>
+      <p class="updated">
+        <strong>Last Updated:</strong> August 13, 2026
+      </p>
+    </header>
+
+    <section>
+      <h2>Information We Collect</h2>
+
+      <p>Language Alarm collects minimal data:</p>
+
+      <ul>
+        <li>
+          <strong>User Preferences:</strong>
+          Selected language, difficulty level, word lists, and alarm times are
+          stored locally on your device only.
+        </li>
+
+        <li>
+          <strong>Voice Snooze (optional, off by default):</strong>
+          If you enable Voice Snooze in Preferences, the app requests
+          microphone access so you can snooze an alarm by speaking the
+          displayed word aloud instead of tapping a button. Audio is processed
+          in real time by Android's built-in speech recognition service, which
+          may be provided by Google, to produce a text transcript. That
+          transcript is compared on-device against the target word. Language
+          Alarm does not record, store, or transmit raw audio itself. The
+          feature listens only during a brief window while the alarm is
+          actively ringing.
+        </li>
+
+        <li>
+          <strong>Text-to-Speech Playback:</strong>
+          Language Alarm uses Android's on-device Google Text-to-Speech engine
+          to speak words aloud. Text is synthesized locally on your device. We
+          do not send text to a cloud API or collect device identifiers or
+          usage counts for this feature.
+        </li>
+
+        <li>
+          <strong>In-App Purchases:</strong>
+          If you purchase the optional Remove Ads upgrade, the transaction is
+          handled entirely by Google Play Billing. Language Alarm does not
+          collect or store your payment information. Google Play manages all
+          billing and payment data according to its own privacy policy.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Information We Do Not Collect</h2>
+
+      <ul>
+        <li>
+          Personal information, such as your name, email address, or phone
+          number
+        </li>
         <li>Location data</li>
         <li>Contact information</li>
         <li>Browsing history</li>
-    </ul>
-    
-    <h2>Third-Party Services</h2>
-    <p><strong>Google AdMob:</strong> Displays ads, may collect device identifiers</p>
-    <p><strong>Google Cloud TTS:</strong> Processes text for speech synthesis</p>
-    
-    <h2>Data Storage</h2>
-    <p>All preferences stored locally on your device. Deleting the app removes all data.</p>
-    
-    <h2>Contact</h2>
-    <p>Questions? Email: warrena2017@gmail.com</p>
+        <li>Recorded or stored audio or voice data</li>
+        <li>Payment or billing information</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Third-Party Services</h2>
+
+      <ul>
+        <li>
+          <strong>Google AdMob:</strong>
+          Displays ads within the app and may collect device identifiers and
+          other data as described in
+          <a
+            href="https://policies.google.com/privacy"
+            rel="noopener noreferrer"
+          >
+            Google's Privacy Policy
+          </a>.
+        </li>
+
+        <li>
+          <strong>Google Play Billing:</strong>
+          Processes in-app purchases, such as removing ads. Payment data is
+          handled by Google, not by Language Alarm.
+        </li>
+
+        <li>
+          <strong>Android Speech Recognition Service:</strong>
+          When Voice Snooze is enabled, your spoken audio is processed by the
+          device's speech recognition service, provided by the operating system
+          or Google, to generate a text transcript. See
+          <a
+            href="https://policies.google.com/privacy"
+            rel="noopener noreferrer"
+          >
+            Google's Privacy Policy
+          </a>
+          for information about how that service handles audio.
+        </li>
+
+        <li>
+          <strong>Google Text-to-Speech (on-device):</strong>
+          Converts word text into spoken audio locally on your device.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Permissions We Use</h2>
+
+      <ul>
+        <li>
+          <strong>Microphone (optional):</strong>
+          Used only for the Voice Snooze feature described above and only while
+          an alarm is actively ringing. You can disable this feature at any
+          time in Preferences. The app will not request microphone access
+          unless you turn this feature on.
+        </li>
+
+        <li>
+          <strong>Exact Alarm and Notification Permissions:</strong>
+          Used to reliably trigger and display your alarms.
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Data Storage</h2>
+
+      <p>
+        All preferences, alarm settings, and generated audio files are stored
+        locally on your device. Deleting the app removes all locally stored
+        data. We do not operate any servers that store your personal data.
+      </p>
+    </section>
+
+    <section>
+      <h2>Children's Privacy</h2>
+
+      <p>
+        Language Alarm does not knowingly collect personal information from
+        children. The app does not require account creation and stores all data
+        locally on the device.
+      </p>
+    </section>
+
+    <section>
+      <h2>Changes to This Policy</h2>
+
+      <p>
+        We may update this policy as the app's features change. Continued use
+        of the app after changes constitutes acceptance of the updated policy.
+      </p>
+    </section>
+
+    <section>
+      <h2>Contact</h2>
+
+      <p>
+        Questions?
+        <a href="mailto:warrena2017@gmail.com">
+          warrena2017@gmail.com
+        </a>
+      </p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Language Alarm. All rights reserved.</p>
+    </footer>
+  </main>
 </body>
 </html>
